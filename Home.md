@@ -11,7 +11,7 @@
 ## 使用说明
 - [在Java工程中使用](在Java工程中使用)
 - [在Kotlin工程中使用](在Kotlin工程中使用)
-- [在JS/TS工程中使用](在JS/TS工程中使用)
+- [在JS和TS工程中使用](在JS和TS工程中使用)
 
 ## todo
 - [ ] 将库打包上传到CocoaPods包管理中心；
