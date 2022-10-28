@@ -1,4 +1,4 @@
-# 在JS/TS工程中使用
+# 在JS和TS工程中使用
 
 - [日期完整信息-CalendarInfo](#日期完整信息-CalendarInfo)
 - [获取当前时间信息](#获取当前时间信息)
