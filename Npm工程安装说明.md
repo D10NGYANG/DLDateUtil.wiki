@@ -1,4 +1,6 @@
 # Npm工程安装说明
 
-# todo
-- [ ] 将库发布到npmjs
+## 安装
+```
+npm i dl-date-util
+```
