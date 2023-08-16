@@ -13,7 +13,9 @@ repositories {
 打开工程根目录的`build.gradle.kts`文件，修改`dependencies`信息
 ```kotlin
 dependencies {
-    // 时间日期处理工具，可以使用最新版本号替换动态版本号+
+    // 时间日期处理工具(跨平台版本)，可以使用最新版本号替换动态版本号+
     implementation("com.github.D10NGYANG:DLDateUtil:+")
+    // 时间日期处理工具(JVM版本)，可以使用最新版本号替换动态版本号+
+    implementation("com.github.D10NGYANG:DLDateUtil-jvm:+")
 }
 ```
